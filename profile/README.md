@@ -1,4 +1,4 @@
-[![BinaryCub — Learn binary options by doing.](https://raw.githubusercontent.com/BinaryCub/.github/main/profile/banner.svg)](https://binarycub.com/)
+[![BinaryCub homepage. Learn binary options by doing.](https://raw.githubusercontent.com/BinaryCub/.github/main/profile/banner.svg)](https://binarycub.com/)
 
 [Learn](https://binarycub.com/learn) · [YouTube](https://www.youtube.com/@BinaryCub) · [About](https://binarycub.com/about) · [Contact](https://binarycub.com/contact)
 
