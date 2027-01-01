@@ -2,7 +2,7 @@
 
 [Lessons](https://binarycub.com/learn) · [Our story](https://binarycub.com/about) · [Contact](https://binarycub.com/contact)
 
-**BinaryCub** helps beginners understand binary options through 190 free, interactive lessons. You can replay a chart, change the terms of a simulated trade and see how the outcome changes. You don’t need a broker account.
+**BinaryCub** is a free, interactive guide to binary options. We’ve built 190 lessons so you can replay charts, experiment with simulated trades and work through the numbers yourself. You don’t need a broker account.
 
 ## Try a lesson
 
@@ -12,12 +12,16 @@
 
 ## Cub Lab
 
-When we review a trade, we want to go straight to the moment it opened on the chart. Finding that moment by hand is easy enough once. Try doing it for a month’s worth of trades.
+We’d love to click on any trade in our history and have the chart jump straight to the moment we opened it. That would save us a lot of scrolling.
 
-That’s the kind of problem we’re working on in **Cub Lab**. We plan to publish each tool here as open source, with instructions for running it, a license and an explanation of what data it uses.
+Cub Lab is where we’ll build tools for tasks like that. We’re exploring how to use broker APIs to bring trade records and charts together, and how AI might help us review them.
+
+We plan to release each tool here as open source so you can see how it works, run it yourself or adapt it to your own workflow.
 
 ## Behind BinaryCub
 
-We were already friends when we started trading binary options in 2014. When people asked us how to get started, we’d tell them to learn the basics first. We built BinaryCub to give them a place to do that without risking money.
+We’re two friends who got into binary options back in 2014. These days we spend most of our time trading crypto, but we still have a soft spot for binary options.
 
-[Hovingx](https://github.com/hovingx) founded BinaryCub and builds the website and interactive exercises. [0xveldora](https://binarycub.com/authors/0xveldora) researches and writes the lessons.
+Over the years, friends have asked us everything from how binary options work to whether you can actually make money trading them. BinaryCub grew out of those conversations.
+
+[Hovingx](https://github.com/hovingx) is our founder and developer. [0xveldora](https://binarycub.com/authors/0xveldora) is our writer and researcher. We decide together what’s worth building and writing about.
