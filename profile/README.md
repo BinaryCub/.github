@@ -1,6 +1,6 @@
 [![BinaryCub — Learn binary options by doing.](https://raw.githubusercontent.com/BinaryCub/.github/main/profile/banner.svg)](https://binarycub.com/)
 
-[Lessons](https://binarycub.com/learn) · [Our story](https://binarycub.com/about) · [Contact](https://binarycub.com/contact)
+[Learn](https://binarycub.com/learn) · [YouTube](https://www.youtube.com/@BinaryCub) · [About](https://binarycub.com/about) · [Contact](https://binarycub.com/contact)
 
 **BinaryCub** is a free, interactive guide to binary options. We’ve built 190 lessons so you can replay charts, experiment with simulated trades and work through the numbers yourself. You don’t need a broker account.
 
